@@ -711,6 +711,10 @@ section { position: relative; }
 .placeholder-page h1 { font-size: clamp(32px, 5vw, 52px); color: var(--white); }
 .placeholder-page p { color: var(--text-dim); font-size: 16px; max-width: 440px; }
 
+/* ---------- Embedded Mindbody widgets ---------- */
+.widget-section { padding: 20px 0 100px; background: var(--bg); }
+.widget-section .mindbody-widget { background: var(--panel-1); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; }
+
 /* ---------- Memberships page: intro + package tiers ---------- */
 .memberships-intro { padding: 160px 0 20px; }
 .memberships-intro .eyebrow { margin-bottom: 10px; }
@@ -743,6 +747,7 @@ section { position: relative; }
 .package-card .amount .currency { font-family: var(--font-display); font-weight: 700; font-size: 16px; color: var(--green-light); }
 .package-card .amount .num { font-family: var(--font-display); font-weight: 900; font-size: 34px; color: var(--white); }
 .package-card .validity { color: var(--text-faint); font-size: 12.5px; }
+.package-card .btn { margin-top: 18px; }
 
 @media (max-width: 1080px) { .package-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 600px) { .package-grid { grid-template-columns: 1fr; } }
